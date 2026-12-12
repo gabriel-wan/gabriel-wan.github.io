@@ -19,7 +19,7 @@ const JOBS: Job[] = [
     company: "SIA Engineering Company",
     logo: { src: "/images/logo-siaec.png", alt: "SIA Engineering Company logo" },
     role: "Digital Transformation Intern",
-    dates: "May – Aug 2026",
+    dates: "May – Jul 2026",
     summary: "Built internal tools for the ground equipment team, including a browser extension that cut a 30-minute daily battery check to under a minute.",
     letter: "/testimonials/siaec-recommendation.pdf",
   },
